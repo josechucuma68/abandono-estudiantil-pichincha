@@ -1,0 +1,60 @@
+{
+  "fecha_utc": "2026-12-05T22:16:05.781100+00:00",
+  "codigos_requeridos": 98,
+  "codigos_cubiertos": 91,
+  "cobertura_porcentual": 92.85714285714286,
+  "fuentes": [
+    {
+      "Fuente": "Cartografía nacional de referencia",
+      "Estado": "Correcto",
+      "Códigos recuperados": 61,
+      "Códigos incorporados": 61,
+      "Detalle": ""
+    },
+    {
+      "Fuente": "Geoportal del Distrito Metropolitano de Quito",
+      "Estado": "Correcto",
+      "Códigos recuperados": 65,
+      "Códigos incorporados": 32,
+      "Detalle": ""
+    },
+    {
+      "Fuente": "Geoportal de la Empresa Eléctrica Quito",
+      "Estado": "Error",
+      "Códigos recuperados": 0,
+      "Códigos incorporados": 0,
+      "Detalle": "Respuesta cartográfica incompleta o incompatible."
+    }
+  ],
+  "faltantes": [
+    {
+      "codigo": "170202",
+      "nombre": "Cayambe"
+    },
+    {
+      "codigo": "170203",
+      "nombre": "Juan Montalvo"
+    },
+    {
+      "codigo": "170257",
+      "nombre": "Juan Montalvo"
+    },
+    {
+      "codigo": "170501",
+      "nombre": "Sangolquí"
+    },
+    {
+      "codigo": "170502",
+      "nombre": "San Pedro De Taboada"
+    },
+    {
+      "codigo": "170503",
+      "nombre": "San Rafael"
+    },
+    {
+      "codigo": "170504",
+      "nombre": "Fajardo"
+    }
+  ],
+  "nota": "Cartografía de referencia; equivalencia histórica no garantizada."
+}
